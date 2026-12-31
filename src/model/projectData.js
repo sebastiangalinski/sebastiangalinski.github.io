@@ -103,8 +103,8 @@ export const projects = [
   },
   {
     id: "countryguessr",
-    year: 2026,
-    month: 1,
+    year: 2025,
+    month: 12,
     title: "CountryGuessr: A Geography-based Web Game",
     duration: "2 months",
     collaborators: "Lauren Endler, Noor Fouad Raheem",
