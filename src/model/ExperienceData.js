@@ -136,7 +136,7 @@ export const experiences = [
     id: "intrec-buddy",
     type: "Student Reception",
     title: "Reception Buddy for the International Reception",
-    organization: "International Reception",
+    organization: "THS International Reception",
     startDate: "2026-03",
     endDate: "2026-09",
     description: "Welcomed international students and helped them adjust to life at KTH and in Sweden. Coordinated activities, maintained communication with assigned students and helped create an inclusive social environment for incoming international students."
