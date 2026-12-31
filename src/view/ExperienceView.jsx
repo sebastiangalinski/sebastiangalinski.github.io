@@ -51,10 +51,10 @@ export function ExperienceView({
     const distance = event.clientX - dragState.current.startX;
     setDragOffset(distance);
     const currentYearIndex = availableYears.indexOf(activeYear);
-    const previewIndex = distance < 0
-      ? currentYearIndex + 1
-      : distance > 0
-        ? currentYearIndex - 1
+    const previewIndex = distance > 0
+      ? currentYearIndex - 1
+      : distance < 0
+        ? currentYearIndex + 1
         : currentYearIndex;
     setPreviewYear(availableYears[previewIndex] ?? null);
   };
@@ -65,7 +65,7 @@ export function ExperienceView({
     const distance = event.clientX - dragState.current.startX;
     const currentYearIndex = availableYears.indexOf(activeYear);
     const threshold = timelineRef.current.clientWidth * .25;
-    const change = distance < -threshold ? 1 : distance > threshold ? -1 : 0;
+    const change = distance > threshold ? -1 : distance < -threshold ? 1 : 0;
     const nextYearIndex = Math.max(
       0,
       Math.min(availableYears.length - 1, currentYearIndex + change)

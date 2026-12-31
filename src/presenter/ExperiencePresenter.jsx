@@ -45,7 +45,7 @@ function prepareExperienceTimeline(selectedYear) {
       const endYear = Number(experience.effectiveEndDate.slice(0, 4));
       return Array.from({ length: endYear - startYear + 1 }, (_, index) => startYear + index);
     })
-  )].sort((first, second) => second - first);
+  )].sort((first, second) => first - second);
   const firstMonth = selectedYear * 12;
   const months = Array.from({ length: 12 }, (_, index) => firstMonth + index);
   const yearStart = `${selectedYear}-01`;
@@ -68,7 +68,7 @@ export function ExperiencePresenter() {
   const availableYears = prepareExperienceTimeline(
     Math.max(...experiences.map((experience) => Number(experience.endDate.slice(0, 4))))
   ).availableYears;
-  const [activeYear, setActiveYear] = useState(availableYears[0]);
+  const [activeYear, setActiveYear] = useState(availableYears[availableYears.length - 1]);
   const [yearDirection, setYearDirection] = useState("next");
   const yearTimelines = Object.fromEntries(
     availableYears.map((year) => [year, prepareExperienceTimeline(year)])
