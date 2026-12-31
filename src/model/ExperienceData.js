@@ -79,7 +79,7 @@ export const experiences = [
     type: "Chapter Involvement",
     title: "Logistics Responsible in the Business Committee",
     organization: "Chapter for Media Technology",
-    startDate: "2026-07",
+    startDate: "2026-09",
     endDate: "2027-06",
     description: "Responsible for logistical planning and coordination of business-related events, ensuring that practical arrangements, resources and schedules are properly organized."
   },
